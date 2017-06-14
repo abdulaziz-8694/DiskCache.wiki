@@ -18,4 +18,5 @@ LinkedHashMap will put the accessed entry to the top thus maintaining the LRU or
 
 Now for the case when the cache files are already present in the files, the entries will be arranged in the order from old to new.
 
-
+#### Usage
+First initialize the cache with the key type and value type. Initialization requires the cache directory, cache capacity in bytes and a CacheIO class for reading from a file and writing to a file policy. Sample usage is there in Main class for cache that stores Strings
